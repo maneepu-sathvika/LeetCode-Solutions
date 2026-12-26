@@ -26,6 +26,9 @@ I'm using this repository to practice Data Structures and Algorithms, improve pr
 |---|---|---|---|---|
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Dynamic Programming | [Python](DynamicProgramming/FibonacciNumber.py) |
 
+Problem No.	Problem Name	Difficulty	Topic	Solution
+70	Climbing Stairs	Easy	Dynamic Programming	Python
+
 ## Goals
 - Practice DSA consistently.
 - Improve logical thinking and problem-solving.
